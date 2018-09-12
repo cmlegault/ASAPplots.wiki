@@ -1,6 +1,6 @@
 Welcome to the ASAPplots wiki!
 
-ASAPplots uses the following packages:
+ASAPplots uses the following packages:  
   Hmisc  
   tseries  
   plotrix  
