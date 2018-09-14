@@ -20,8 +20,8 @@ In your R code, be sure to call both ASAPplots and dplyr using the library funct
 To create the standard plots use PlotASAP(wd,asap.name) where wd=the directory where you ran ASAP and have results and asap.name=the filename of your run without any extension. Note, do not include "\\" or "/" at the end of wd.
 
 For example,  
-`asap.name <- "simple"  `
-`wd <- "C:\\Users\\chris.legault\\Desktop\\testingASAPplots"`
+`asap.name <- "simple"  `  
+`wd <- "C:\\Users\\chris.legault\\Desktop\\testingASAPplots"`  
 `PlotASAP(wd, asap.name)  `
 
 For details about the plots, csv, and pdf files created, see the [User's Guide](files/ASAP3_Plots_FYI_April_2014_FINAL.pdf "User's Guide PDF").
