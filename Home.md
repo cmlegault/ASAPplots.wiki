@@ -13,7 +13,7 @@ To install the ASAPplots package from this site make sure you have devtools inst
 `  devtools::install_github("cmlegault/ASAPplots")`
 
 In your R code, be sure to call both ASAPplots and dplyr using the library function:  
-`library(ASAPplots)  
+`library(ASAPplots)    
 library(dplyr)  `
 
 
