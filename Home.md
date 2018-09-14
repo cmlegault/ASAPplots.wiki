@@ -9,7 +9,7 @@ ASAPplots uses the following packages:
   dplyr  
   readr  
 
-To install the package from this site make sure you have devtools installed then use
+To install the ASAPplots package from this site make sure you have devtools installed then use
   devtools::install_github("cmlegault/ASAPplots")
 
 In your R code, be sure to call both ASAPplots and dplyr using the library function:  
