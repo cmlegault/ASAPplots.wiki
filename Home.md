@@ -13,8 +13,8 @@ To install the ASAPplots package from this site make sure you have devtools inst
 `  devtools::install_github("cmlegault/ASAPplots")`
 
 In your R code, be sure to call both ASAPplots and dplyr using the library function:  
-`library(ASAPplots)  `
-`library(dplyr)  `
+`library(ASAPplots)  
+library(dplyr)  `
 
 
 To create the standard plots use PlotASAP(wd,asap.name) where wd=the directory where you ran ASAP and have results and asap.name=the filename of your run without any extension. Note, do not include "\\" or "/" at the end of wd.
