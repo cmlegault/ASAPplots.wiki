@@ -7,7 +7,6 @@ ASAPplots uses the following packages:
   reshape2  
   plotMCMC  
   dplyr  
-  tidyr  
   readr  
 
 To install the package from this site make sure you have devtools installed then use
