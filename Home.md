@@ -2,7 +2,7 @@ Welcome to the ASAPplots wiki!
 
 ASAPplots uses the following packages (make sure you have installed them):  
   dplyr  
-  Hmisc 
+  Hmisc  
   officer   
   plotMCMC  
   plotrix  
