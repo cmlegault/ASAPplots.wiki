@@ -1,5 +1,8 @@
 Welcome to the ASAPplots wiki!
 
+For more details:
+`vignette("docx-vignette")`  
+
 ASAPplots uses the following packages (make sure you have installed them):  
   dplyr  
   Hmisc  
@@ -11,7 +14,7 @@ ASAPplots uses the following packages (make sure you have installed them):
   tseries  
 
 To install the ASAPplots package from this site make sure you have devtools installed then use
-`  devtools::install_github("cmlegault/ASAPplots")`
+`  devtools::install_github("cmlegault/ASAPplots", build_vignettes = TRUE)`
 
 In your R code, be sure to call both ASAPplots and dplyr using the library function:  
 ```r
