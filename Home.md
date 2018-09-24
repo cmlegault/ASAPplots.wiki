@@ -14,9 +14,10 @@ To install the ASAPplots package from this site make sure you have devtools inst
 `  devtools::install_github("cmlegault/ASAPplots")`
 
 In your R code, be sure to call both ASAPplots and dplyr using the library function:  
-`library(ASAPplots)  `    
-`library(dplyr)  `
-
+```r
+library(ASAPplots)      
+library(dplyr)  
+```
 
 To create the standard plots use PlotASAP(wd,asap.name) where wd=the directory where you ran ASAP and have results and asap.name=the filename of your run without any extension. Note, do not include "\\" or "/" at the end of wd.
 
@@ -28,10 +29,12 @@ PlotASAP(wd, asap.name)
 ```
 To create a Word document of figures with captions use createDefaultdocxASAPcontrolfile() to create a default docxASAP.csv. This file can be modified to select different figures to include in the Word document. To create the Word Document use docxASAP(). There are a number of options to customize which figures are included and how the captions are created. 
 
-For example,  
-`asap.name <- "simple" `   
-`wd <- "C:\\Users\\chris.legault\\Desktop\\testingASAPplots"`  
-`createDefaultdocxASAPcontrolfile(wd) `  
-`docxASAP(wd, asap.name) `  
+For example, 
+```r 
+asap.name <- "simple"    
+wd <- "C:\\Users\\chris.legault\\Desktop\\testingASAPplots"  
+createDefaultdocxASAPcontrolfile(wd)   
+docxASAP(wd, asap.name)   
+```
 
 For details about the plots, csv, and pdf files created, see the [User's Guide](files/ASAP3_Plots_FYI_April_2014_FINAL.pdf "User's Guide PDF").
