@@ -1,8 +1,5 @@
 Welcome to the ASAPplots wiki!
 
-For more details:
-`vignette("docx-vignette")`  
-
 ASAPplots uses the following packages (make sure you have installed them):  
   dplyr  
   Hmisc  
@@ -41,3 +38,6 @@ docxASAP(wd, asap.name)
 ```
 
 For details about the plots, csv, and pdf files created, see the [User's Guide](files/ASAP3_Plots_FYI_April_2014_FINAL.pdf "User's Guide PDF").
+
+For more details, use the following line in R:
+`vignette("docx-vignette")`  
