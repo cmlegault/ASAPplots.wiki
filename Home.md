@@ -39,5 +39,7 @@ docxASAP(wd, asap.name)
 
 For details about the plots, csv, and pdf files created, see the [User's Guide](files/ASAP3_Plots_FYI_April_2014_FINAL.pdf "User's Guide PDF").
 
-For more details, use the following line in R:
+For more details, use the following line in RSudio:
 `vignette("docx-vignette")`  
+or the following line in R:
+`browseVignettes("ASAPplots")`
