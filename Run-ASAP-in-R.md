@@ -41,7 +41,7 @@ shell(paste("ASAP3.exe -ind", newfname), intern=TRUE)
 an <- substr(newfname, 1, nchar(newfname) - 4)  
 exts <- c(".rep", ".rdat", ".bar", ".cor", ".par", ".std")  
 for (i in 1:length(exts)){  
-  file.copy(from = paste0("asap3.", exts[i]), to = paste0(an, exts[i]))  
+  file.copy(from = paste0("asap3", exts[i]), to = paste0(an, exts[i]))  
 }  
 ```
 
