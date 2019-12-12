@@ -39,6 +39,9 @@ docxASAP(wd, asap.name)
 
 For details about the plots, csv, and pdf files created, see the [User's Guide](files/ASAP3_Plots_FYI_April_2014_FINAL.pdf "User's Guide PDF").
 
+Note: version 0.2.17 added an option for the age composition residual bubble plots. The original plots used red for negative and white for positive residuals. The new default plots use red for negative and blue for positive residuals. To see the original bubble colors, set the variable orig.bubble.colors to TRUE in the PlotASAP call:
+`PlotASAP(wd, asap.name, orig.bubble.colors=TRUE)`
+
 For more details, use the following line in RSudio:
 `vignette("docx-vignette")`  
 or the following line in R:
