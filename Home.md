@@ -12,6 +12,8 @@ ASAPplots uses the following packages (make sure you have installed them):
 
 To install the ASAPplots package from this site make sure you have devtools installed then use
 `  devtools::install_github("cmlegault/ASAPplots", build_vignettes = TRUE)`
+Some folks using federal laptops have encountered problems using this approach to install the package. An alternative is to use
+`  pak::pkg_install("cmlegault/ASAPplots")`
 
 In your R code, be sure to call both ASAPplots and dplyr using the library function:  
 ```r
